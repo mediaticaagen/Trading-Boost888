@@ -6,8 +6,9 @@ window.TB_CONFIG = {
   instagram: 'https://www.instagram.com/trading_boost_?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==',
   facebook: 'https://www.facebook.com/share/1DxvAgFDNt/?mibextid=wwXIfr',
   videos: [
-    {src:null, poster:null, captions:null, filename:'NEW CRM SIGN UP.mp4'},
-    {src:null, poster:null, captions:null, filename:'Deposit New CRM.mp4'},
-    {src:null, poster:null, captions:null, filename:'Withdraw New CRM.mp4'}
+    {src:'assets/videos/NEW CRM SIGN UP.mp4', poster:null, captions:null, filename:'NEW CRM SIGN UP.mp4'},
+    {src:'assets/videos/Deposit New CRM.mp4', poster:null, captions:null, filename:'Deposit New CRM.mp4'},
+    {src:'assets/videos/Withdraw New CRM.mp4', poster:null, captions:null, filename:'Withdraw New CRM.mp4'}
   ]
 };
+
