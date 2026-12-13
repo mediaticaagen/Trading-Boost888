@@ -63,3 +63,25 @@ app.js — rendered sections, navigation, FAQ, contact, media and motion
 base.css — header, hero and guide foundation
 site.css — final styling, section layouts, mobile form, RTL and motion
 footer.css / faq.css — footer and FAQ visual foundations
+
+## Latest video upload configuration
+
+Video sources are now enabled and point directly inside assets/ (not assets/videos/):
+- assets/NEW CRM SIGN UP.mp4 — Step 01
+- assets/Deposit New CRM.mp4 — Step 02
+- assets/Withdraw New CRM.mp4 — Step 03
+Upload these files with exact spelling and capitalization. The videos are not included in this ZIP. Until uploaded, playing a tutorial will show the video-loading error and support link. This configuration supersedes the earlier src:null and assets/videos setup instructions.
+
+## Latest mobile video and color fix
+
+The tutorial containers now have explicit 100% widths, min-width:0, bounded 16:9 aspect ratios, clipped rounded boundaries and an absolutely positioned play button with no fixed minimum height. Actual video uses object-fit:contain. The older navy/blue-glow palette and gold eyebrow accents are restored, background dots are removed, and primary buttons remain white. Replace site.css on GitHub to apply this update. Clear the browser cache or hard-refresh after GitHub Pages finishes deployment.
+
+## Latest section placement and mobile FAQ update
+
+The Trading Account Guide now appears only on the Start Trading account page, directly above Ready to start trading. The phone hero heading scales around 30–36px. On phones the FAQ uses inline expandable answers directly under their own questions; desktop retains the split question/answer layout. All five category labels wrap without truncating Community. Browser-checked at 390px: guide ordering correct, FAQ expansion works, Community fully within viewport, no horizontal page overflow, and no console errors observed.
+
+## Current video folder (latest instruction)
+All three sources now use assets/videos/ with exact filenames: NEW CRM SIGN UP.mp4, Deposit New CRM.mp4, Withdraw New CRM.mp4. This supersedes the earlier assets/ root configuration. Replace config.js on the published site and upload the MP4 files into assets/videos/.
+
+## Latest button palette
+Primary actions use the electric-blue gradient (#3781FC → #1951FC) with white text. Secondary hero/closing actions, header Get in touch, mobile-menu Get in touch, community CTA and contact Back/Cancel use white with dark text. Language controls remain subtle glass controls.

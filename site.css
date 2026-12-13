@@ -9,3 +9,48 @@
 /* Reveal elements on first visibility; without JS, content remains visible. */
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}.reveal:not(.is-visible){animation:none}.reveal.is-visible{opacity:1;transform:none;animation:none}.guide,.section-shell{scroll-margin-top:0}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Revision: navy/blue/gold palette; no background dots; bounded tutorial media. */
+:root{--navy:#050a14;--text:#f5f7ff;--muted:#a4b2ca;--gold:#e5c785}
+body{background-color:#050a14;background-image:radial-gradient(ellipse 75% 760px at 50% 0%,rgba(20,66,139,.56),transparent 80%);color:var(--text)}
+body::before{content:none;display:none;background:none}
+.header.is-scrolled{background:linear-gradient(115deg,rgba(32,65,108,.73),rgba(54,84,127,.62),rgba(17,40,76,.8));border-color:rgba(167,217,255,.22)}
+.eyebrow,.section-eyebrow{color:#e5c785}.guide-step,.card-index,.module-list article>span{color:#a7d9ff}
+.guide-card,.glass-card{background:linear-gradient(145deg,rgba(11,28,53,.8),rgba(6,17,33,.94));border-color:rgba(167,217,255,.2)}
+.focus-card{background:radial-gradient(ellipse at 25% 0%,rgba(27,78,153,.45),transparent 85%),#08172b;border-color:rgba(167,217,255,.2)}
+.closing-card,.account-card{background:linear-gradient(135deg,rgba(16,49,99,.72),rgba(6,17,33,.86));border-color:rgba(167,217,255,.2)}
+.tb-faq-answer-card,.tb-faq-question[aria-pressed=true]{background:linear-gradient(140deg,#0e2340,#081321);border-color:rgba(167,217,255,.16)}
+.tb-footer{background:transparent}.white,.controls .white,.actions .white{background:#f5f7ff;color:#081427;border-color:#f5f7ff}.white:hover{background:#fff}
+.guide-grid,.guide-grid>*,.guide-card,.video-slot,.play-tutorial{min-width:0;max-width:100%;box-sizing:border-box}
+.guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.guide-card{overflow:hidden}
+.video-slot{width:100%;align-self:stretch;flex:none;aspect-ratio:16/9;min-height:0;margin-top:auto;padding:0;overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 25%,#173967,transparent 90%),#071322}
+.play-tutorial{display:flex;position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:16px;border:0;overflow:hidden;border-radius:inherit;gap:10px}
+.play-tutorial img{display:block;max-width:100%;width:100%;height:100%;object-fit:cover}
+.video-slot video{display:block;width:100%;max-width:100%;height:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;aspect-ratio:16/9;background:#020814;border-radius:inherit}
+.video-slot:has(>p),.video-slot:not(:has(video)):not(:has(.play-tutorial)){padding:16px}
+@media(max-width:900px){.guide-grid{grid-template-columns:minmax(0,1fr)}.guide-card{width:100%;min-width:0}.video-slot{width:100%;max-width:100%;min-height:0}.play-symbol{font-size:28px!important}}
+
+/* Guide moved onto Start Trading; phone hero and FAQ refinements. */
+.account-main{display:block;min-height:0;padding:0 0 64px}.account-main>.guide{padding-top:64px;padding-bottom:52px}.account-main>.account-card{margin:0 auto;max-width:640px;width:calc(100% - 48px)}
+.faq-item{min-width:0}.faq-inline-answer{display:none}.faq-inline-answer[hidden]{display:none!important}
+@media(max-width:650px){
+ .content h1{font-size:clamp(30px,8.3vw,36px);line-height:1.16;letter-spacing:-.035em;margin:28px auto 24px;max-width:360px}
+ .content p{font-size:15px;line-height:1.7}.hero{padding-top:42px}.eyebrows{gap:12px}
+ .tb-faq-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 19px;overflow:visible;padding-bottom:24px}
+ .tb-faq-tabs button{flex:0 0 auto;font-size:12px;padding:10px 0;white-space:nowrap;max-width:100%}
+ .tb-faq-grid{display:block}.tb-faq-questions{gap:12px}.tb-faq-answer-card{display:none}
+ .faq-item{border:1px solid transparent;border-radius:14px;overflow:hidden}.faq-item.is-open{border-color:rgba(167,217,255,.2);background:linear-gradient(140deg,#0e2340,#081321)}
+ .faq-item .tb-faq-question{min-height:62px;font-size:14px;padding:18px 16px;box-shadow:none;border:0;border-radius:0;background:transparent;color:#bdcbe0}
+ .faq-item .tb-faq-question[aria-expanded=true]{color:#f5f7ff}
+ .faq-inline-answer:not([hidden]){display:block;padding:0 16px 20px}.faq-inline-answer p{font-size:14px;line-height:1.85;color:#afc1dc}.faq-inline-answer .tb-faq-contact-numbers{font-size:13px}
+ .account-main>.guide{padding-top:42px;padding-bottom:34px}.account-main>.account-card{width:calc(100% - 40px)}
+}
+@media(max-width:370px){.content h1{font-size:30px}.tb-faq-tabs{gap:4px 16px}.tb-faq-tabs button{font-size:11px}}
+
+/* Button palette: electric-blue primary actions and white secondary actions. */
+.white,.controls .white,.actions .white,.contact-actions .white,.account-button{background:linear-gradient(120deg,#3781fc,#1951fc);color:#ffffff;border-color:#80b3ff80;box-shadow:inset 0 1px 0 #d1e5ff40,0 7px 24px #1951fc26}
+.white:hover,.controls .white:hover,.actions .white:hover,.contact-actions .white:hover,.account-button:hover{background:linear-gradient(120deg,#4b91ff,#2963ff);color:#fff}
+.actions>.pill:not(.white),.controls>.contact,.mobile-actions>.pill:not(.white),.community-cta{background:#f5f7ff;color:#081427;border-color:#f5f7ff;box-shadow:none}
+.actions>.pill:not(.white):hover,.controls>.contact:hover,.mobile-actions>.pill:not(.white):hover,.community-cta:hover{background:#ffffff;color:#081427}
+.contact-actions>#contact-back{background:#f5f7ff;color:#081427;border-color:#f5f7ff}
