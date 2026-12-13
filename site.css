@@ -118,3 +118,21 @@ body::before{content:none;display:none;background:none}
 @media(max-width:900px){.header .brand{flex:1 1 auto;width:auto;max-width:none;margin-inline-end:8px}.header .brand-logo{width:260px;max-width:100%;height:auto;max-height:none}.bar{gap:6px}.controls{flex:0 0 auto}.tb-footer .tb-footer-brand{width:440px;max-width:100%}}
 @media(max-width:500px){.bar{padding-inline:10px;padding-block:4px}.header .brand-logo{width:245px}.header .brand{margin-inline-end:4px}.controls .language{padding:8px 9px!important}.menu-toggle{width:28px}.tb-footer .tb-footer-brand{width:100%;max-width:380px}}
 @media(max-width:370px){.bar{padding-inline:8px;gap:4px}.header .brand-logo{width:220px}.header .brand{margin-inline-end:2px}.controls .language{font-size:11px!important;padding:7px 8px!important}.menu-toggle{width:25px}}
+
+/* Final requested logo sizes: desktop 200px, compact phones, footer 350px. */
+.header .brand{flex:0 1 200px;width:200px;max-width:200px}
+.header .brand-logo{width:200px;max-width:100%;height:auto;max-height:none}
+.tb-footer .tb-footer-brand{width:350px;max-width:100%;margin-inline:auto}
+.tb-footer .tb-footer-brand .brand-logo{width:100%;max-width:100%;height:auto;max-height:none}
+@media(max-width:900px){.header .brand{flex:0 1 170px;width:170px;max-width:170px}.header .brand-logo{width:170px;height:auto}.controls{margin-inline-start:auto}.tb-footer .tb-footer-brand{width:350px;max-width:100%}}
+@media(max-width:500px){.header .brand{flex-basis:155px;width:155px;max-width:155px}.header .brand-logo{width:155px}.tb-footer .tb-footer-brand{width:350px;max-width:100%}}
+@media(max-width:370px){.header .brand{flex-basis:140px;width:140px;max-width:140px}.header .brand-logo{width:140px}}
+
+/* Smaller logo: latest owner correction, overriding earlier sizes. */
+.header .brand{flex:0 1 150px;width:150px;max-width:150px}
+.header .brand-logo{width:150px;max-width:100%;height:auto;max-height:none}
+.tb-footer .tb-footer-brand{width:220px;max-width:100%;margin-inline:auto}
+.tb-footer .tb-footer-brand .brand-logo{width:100%;max-width:100%;height:auto;max-height:none}
+@media(max-width:900px){.header .brand{flex:0 1 130px;width:130px;max-width:130px}.header .brand-logo{width:130px}.tb-footer .tb-footer-brand{width:220px;max-width:100%}}
+@media(max-width:500px){.header .brand{flex-basis:115px;width:115px;max-width:115px}.header .brand-logo{width:115px}.tb-footer .tb-footer-brand{width:200px;max-width:100%}}
+@media(max-width:370px){.header .brand{flex-basis:105px;width:105px;max-width:105px}.header .brand-logo{width:105px}}
