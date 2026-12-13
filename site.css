@@ -54,3 +54,11 @@ body::before{content:none;display:none;background:none}
 .actions>.pill:not(.white),.controls>.contact,.mobile-actions>.pill:not(.white),.community-cta{background:#f5f7ff;color:#081427;border-color:#f5f7ff;box-shadow:none}
 .actions>.pill:not(.white):hover,.controls>.contact:hover,.mobile-actions>.pill:not(.white):hover,.community-cta:hover{background:#ffffff;color:#081427}
 .contact-actions>#contact-back{background:#f5f7ff;color:#081427;border-color:#f5f7ff}
+
+/* Compact phone CTAs and narrower desktop journey card. */
+.closing-card{max-width:960px;margin-inline:auto;width:100%}
+@media(max-width:650px){
+ .hero .actions{align-items:center;gap:12px}
+ .hero .actions>.pill{width:auto;min-width:0;max-width:100%;min-height:44px;padding:12px 24px;font-size:14px;line-height:1.35;flex:0 0 auto}
+ .community-cta{width:auto;max-width:100%;min-width:0;min-height:44px;padding:12px 22px;font-size:14px;line-height:1.35}
+}
