@@ -85,3 +85,27 @@ All three sources now use assets/videos/ with exact filenames: NEW CRM SIGN UP.m
 
 ## Latest button palette
 Primary actions use the electric-blue gradient (#3781FC → #1951FC) with white text. Secondary hero/closing actions, header Get in touch, mobile-menu Get in touch, community CTA and contact Back/Cancel use white with dark text. Language controls remain subtle glass controls.
+
+## Compact CTA sizing
+Phone hero Get started / Explore our Academy buttons now use content width, 14px text, 12px vertical padding and a 44px minimum touch height instead of full-width oversized pills. Community CTA uses matching compact sizing. The closing Ready to Start Your Gold Trading Journey card is capped at 960px and centered on desktop.
+
+## Supplied logo configured
+The production logo is assets/trading-boost-logo.svg (white artwork). The alternate assets/trading-boost-logo-blue.svg contains the blue-and-white artwork. Both are derived from the owner's SVG exports with transparent outer whitespace trimmed via the SVG viewBox; artwork paths are unchanged. config.js now sets logo to assets/trading-boost-logo.svg. Upload the SVG file as an ordinary file inside assets, not as a ZIP. AI and EPS source files are not needed on the website. The original SVG exports are also included for reference. Responsive dimensions are in site.css.
+
+## Latest logo, account layout and phone prefix
+Logo enlarged to 230px desktop header and 300px footer with responsive mobile dimensions. All three tutorial slots measure exactly 16:9. Account page order is now Ready to start trading first, then Your Trading Account Guide. Step 2 includes assets/lebanon-flag.svg before the editable +961 field; the Lebanon flag hides when a different country code is entered. Browser checks confirmed the page order, logo width and 16:9 dimensions.
+
+## Latest owner correction
+Lebanon flag removed from the form. Country code remains editable and prefilled +961. Logo increased again: 290px desktop header, 360px footer, and 195–220px on typical phone/tablet widths with smaller-screen safeguards. This overrides earlier logo sizes and flag instructions.
+
+## Latest navigation refinement
+Logo increased to 320px desktop, 240px tablet and 215px typical mobile (190px on narrow phones); footer logo 400px maximum. Navigation vertical padding reduced and logo height bounded to keep the bar slimmer. Scrolled glass surface is lighter blue-gray with a brighter fine border; top-of-page header remains transparent. Latest rules are at the end of site.css.
+
+## Stable mobile viewport
+Mobile native scrollbar chrome is hidden; normal vertical touch scrolling remains enabled. Header logo now shrinks within the space remaining beside language/menu controls. Phone page containers and media are width-bounded; horizontal overflow is clipped, with an older-browser fallback. User pinch zoom is not disabled.
+
+## Darker navbar and coordinated logo dimensions
+The scrolled header is dark navy again. Previous logo width changes were limited by older fixed height/max-height rules and mobile flex constraints. Latest selectors override both width and height constraints: desktop navbar logo 290px wide at its natural aspect ratio, responsive logo fills available mobile header width, footer wordmark 440px desktop and up to 380px mobile. Header at the page top remains transparent. Refresh cached CSS after publishing.
+
+## Floating brand symbol
+The supplied favicon SVG contains both a symbol and leftover BOOST lettering. The production assets/trading-boost-icon.svg retains only the owner's symbol group, preserving its original blue gradients and cropping transparent padding. It now replaces the previous spheres as subtle floating artwork behind the hero and footer. Decorative layers are pointer-events:none and aria-hidden, with reduced-motion support and bounded phone positioning. The favicon uses the same isolated symbol. Upload app.js, site.css, assets/trading-boost-icon.svg and assets/favicon.svg. Existing small header/footer wordmark sizes remain unchanged.
