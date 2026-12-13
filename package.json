@@ -1,0 +1,7 @@
+{
+  "name": "trading-boost-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trading Boost Academy bilingual static frontend website",
+  "scripts": {"start": "node server.mjs", "check": "node --check app.js && node --check locales.js && node --check config.js && node --check faq-data.js"}
+}
